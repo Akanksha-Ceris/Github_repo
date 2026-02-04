@@ -1,1 +1,3 @@
  Hello gitrepo!!!
+ take input from user
+ add the values
